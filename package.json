@@ -1,0 +1,17 @@
+{
+  "name": "hj-link-bridge",
+  "version": "1.38.0",
+  "description": "해정이의 보스사냥 — 마크 /connect ⇄ 디코 봇 중계 서버",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "discord.js": "^14.29.0",
+    "mcpews": "^4.0.3"
+  }
+}
